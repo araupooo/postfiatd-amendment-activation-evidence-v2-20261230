@@ -23,7 +23,7 @@ jobs:
           fi
           python3 - <<'PY'
           import pathlib
-          AT='src/xrpld/app/misc/AmendmentTable.cpp'
+          AT='src/xrpld/app/misc/detail/AmendmentTable.cpp'
           AH='src/xrpld/app/misc/AmendmentTable.h'
           LG='src/libxrpl/protocol/ErrorCodes.cpp'
           claims=[
