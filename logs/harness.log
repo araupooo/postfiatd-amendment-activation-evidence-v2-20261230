@@ -1,0 +1,11 @@
+PASS amendment_table
+PASS amendment_header
+PASS amendment_blocked
+PASS ledger_amendment
+PASS amendment_impl
+PASS amendment_support
+PASS threshold_exact_80
+PASS below_threshold
+PASS unknown_amendment_blocked
+PASS empty_votes
+TOTAL 10 passed, 0 failed

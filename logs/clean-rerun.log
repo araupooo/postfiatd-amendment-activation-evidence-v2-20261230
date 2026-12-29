@@ -1,0 +1,19 @@
+PASS amendment_table
+PASS amendment_header
+PASS amendment_blocked
+PASS ledger_amendment
+PASS amendment_impl
+PASS amendment_support
+PASS threshold_exact_80
+PASS below_threshold
+PASS unknown_amendment_blocked
+PASS empty_votes
+TOTAL 10 passed, 0 failed
+PASS C01 src/xrpld/app/misc/detail/AmendmentTable.cpp:1-1000 AmendmentTable amendment_table
+PASS C02 src/xrpld/app/misc/AmendmentTable.h:1-1000 AmendmentTable amendment_header
+PASS C03 src/libxrpl/protocol/ErrorCodes.cpp:1-200 amendmentBlocked amendment_blocked
+PASS C04 src/libxrpl/protocol/ErrorCodes.cpp:1-200 Amendment ledger_amendment
+PASS C05 src/xrpld/app/misc/detail/AmendmentTable.cpp:1-1000 Amendment amendment_impl
+PASS C06 src/xrpld/app/misc/AmendmentTable.h:1-1000 Amendment amendment_support
+PIN 0085a1ff885d6a446369cf73a4430f75af22be55
+TOTAL 6 citations verified, 0 failed
